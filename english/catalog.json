@@ -7,7 +7,7 @@
       "name": "分级读物",
       "name_en": "Graded Readers",
       "description": "8 Aesop's Fables (simplified retellings) and 4 original educational articles — 12 texts at A1-B1 levels",
-      "download_url": "graded-readers-v1.zip",
+      "download_url": "graded-readers-v1.1.zip",
       "size_mb": 0.01,
       "entry_count": 12,
       "levels": ["A1", "A2", "B1"],
