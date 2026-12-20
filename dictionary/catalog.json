@@ -1,6 +1,6 @@
 {
   "agent_id": "dictionary",
-  "updated_at": "2026-10-17",
+  "updated_at": "2026-12-20",
   "packs": [
     {
       "id": "simplewiki_dict_essential",
@@ -49,7 +49,22 @@
         "github": "https://raw.githubusercontent.com/ruth-zhangx/mindivy-resources/main/dictionary/enwiktionary-dict-full-v4.zip",
         "gitee": "https://gitee.com/ruth-zhangx/mindivy-resources/releases/download/wiki-enwiktionary-dict-full-v4/enwiktionary-dict-full-v4.zip"
       }
+    },
+    {
+      "id": "cc_cedict_zh_en",
+      "name": "CC-CEDICT 中英词典",
+      "name_en": "CC-CEDICT Chinese-English Dictionary",
+      "description": "Chinese-English dictionary data for local word lookup — 121,557 simplified-Chinese headwords merged from the 125,597-entry CC-CEDICT release (2026-12-19). Tone-marked pinyin and English definitions; multi-reading words grouped per reading. Non-CJK headwords omitted. Source: CC-CEDICT by MDBG (CC BY-SA 4.0).",
+      "download_url": "cc-cedict-zh-en-v1.zip",
+      "size_mb": 3.83,
+      "entry_count": 121557,
+      "levels": [],
+      "version": "1.0",
+      "pack_kind": "dictionary",
+      "platform_download_urls": {
+        "github": "https://raw.githubusercontent.com/ruth-zhangx/mindivy-resources/main/dictionary/cc-cedict-zh-en-v1.zip",
+        "gitee": "https://gitee.com/ruth-zhangx/mindivy-resources/raw/main/dictionary/cc-cedict-zh-en-v1.zip"
+      }
     }
   ]
 }
-
